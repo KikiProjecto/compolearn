@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-12-15T04:32:56.170Z",
+  "source": "Provider token_count event, cumulative for parent session at verification",
+  "usage": {
+    "input_tokens": 48220860,
+    "cached_input_tokens": 39344992,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 196018,
+    "reasoning_output_tokens": 36556,
+    "total_tokens": 48416878
+  }
+}

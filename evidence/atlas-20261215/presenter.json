@@ -1,0 +1,18 @@
+{
+ "backend": "headless",
+ "starts": [
+  {
+   "start": 2
+  },
+  {
+   "start": 1133
+  },
+  {
+   "start": 2061
+  },
+  {
+   "start": 3192
+  }
+ ],
+ "scope": "Headless launch only. Presenter pointer playback is not exposed."
+}

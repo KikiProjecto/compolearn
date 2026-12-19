@@ -1,0 +1,692 @@
+{
+  "id": {
+    "cpu": {
+      "id": "cpu",
+      "n": "01",
+      "name": "CPU",
+      "full": "Central Processing Unit",
+      "sub": "Unit pemroses pusat",
+      "intro": "CPU menjalankan instruksi dan mengoordinasikan operasi inti sistem. Kerja aktual juga dipengaruhi beban, rancangan, daya, dan pendinginan.",
+      "body": "Unit kontrol mengarahkan urutan instruksi; unit logika-aritmetika mengerjakan operasi tertentu. Cache menyimpan data yang sering dibutuhkan lebih dekat dengan inti.",
+      "points": [
+        "Cocokkan soket dan dukungan platform motherboard.",
+        "Pendinginan menjaga suhu kerja dalam rentang yang ditetapkan.",
+        "Jumlah inti dan utas memberi konteks kapasitas, bukan ukuran tunggal kinerja."
+      ],
+      "terms": [
+        [
+          "Inti",
+          "Unit pemrosesan yang menjalankan alur instruksi."
+        ],
+        [
+          "Cache",
+          "Memori cepat kecil di dekat inti prosesor."
+        ],
+        [
+          "Soket",
+          "Antarmuka fisik dan elektrik ke motherboard."
+        ]
+      ],
+      "gallery": [
+        "cpu1",
+        "cpu2"
+      ],
+      "qs": [
+        {
+          "q": "Komponen mana yang menjalankan instruksi program?",
+          "options": [
+            "CPU",
+            "RAM",
+            "SSD",
+            "Konektor SATA"
+          ],
+          "answer": 0,
+          "why": "CPU mengeksekusi instruksi dan mengoordinasikan operasi pemrosesan."
+        },
+        {
+          "q": "Apa fungsi cache pada CPU?",
+          "options": [
+            "Menyimpan data yang sering dibutuhkan dekat inti",
+            "Menghubungkan komputer ke jaringan",
+            "Menyimpan berkas setelah daya mati",
+            "Mengubah tegangan rumah"
+          ],
+          "answer": 0,
+          "why": "Cache adalah memori cepat dekat inti untuk data/instruksi yang sering dibutuhkan."
+        },
+        {
+          "q": "Apa arti soket prosesor?",
+          "options": [
+            "Antarmuka pemasangan CPU pada motherboard",
+            "Ruang penyimpanan SSD",
+            "Lapisan pelindung RAM",
+            "Kipas tambahan"
+          ],
+          "answer": 0,
+          "why": "Soket menghubungkan prosesor dengan motherboard secara fisik dan elektrik."
+        },
+        {
+          "q": "Mengapa pendinginan CPU penting?",
+          "options": [
+            "Membantu menjaga suhu kerja",
+            "Menambah kapasitas RAM",
+            "Mengubah konektor monitor",
+            "Menyimpan berkas sementara"
+          ],
+          "answer": 0,
+          "why": "Pembuangan panas membantu CPU beroperasi dalam rentang suhu rancangan."
+        },
+        {
+          "q": "Apakah jumlah inti saja selalu menentukan kinerja keseluruhan?",
+          "options": [
+            "Tidak; beban dan rancangan juga berpengaruh",
+            "Ya, selalu",
+            "Hanya pada penyimpanan",
+            "Hanya saat komputer mati"
+          ],
+          "answer": 0,
+          "why": "Kinerja turut dipengaruhi beban, arsitektur, frekuensi, daya, dan pendinginan."
+        }
+      ]
+    },
+    "ram": {
+      "id": "ram",
+      "n": "02",
+      "name": "RAM",
+      "full": "Random Access Memory",
+      "sub": "Memori kerja sementara",
+      "intro": "RAM menampung data yang sedang digunakan agar CPU dapat mengaksesnya dengan cepat. RAM bersifat volatil: daya terputus, data kerja di dalamnya hilang.",
+      "body": "RAM dipasang pada slot memori motherboard. Modul desktop umum berbentuk DIMM; bentuk perangkat kecil dapat berbeda. Generasi dan konfigurasi harus sesuai dukungan platform.",
+      "points": [
+        "Kapasitas memadai membantu beberapa beban aktif berjalan bersamaan.",
+        "RAM bukan tempat simpan permanen untuk berkas.",
+        "Jenis modul dan generasi harus sesuai slot dan dukungan motherboard."
+      ],
+      "terms": [
+        [
+          "Volatil",
+          "Data hilang ketika daya terputus."
+        ],
+        [
+          "DIMM",
+          "Bentuk modul memori yang umum pada desktop."
+        ],
+        [
+          "Kanal",
+          "Jalur komunikasi memori yang aktif bergantung konfigurasi."
+        ]
+      ],
+      "gallery": [
+        "ram"
+      ],
+      "qs": [
+        {
+          "q": "Apa peran utama RAM saat komputer bekerja?",
+          "options": [
+            "Menampung data yang sedang digunakan",
+            "Menyimpan arsip permanen",
+            "Menghubungkan kabel daya",
+            "Menjalankan pendingin"
+          ],
+          "answer": 0,
+          "why": "RAM menampung data aktif untuk akses kerja cepat oleh CPU."
+        },
+        {
+          "q": "Apa arti memori volatil?",
+          "options": [
+            "Data hilang ketika daya terputus",
+            "Data selalu tersimpan selamanya",
+            "Data hanya dibaca sekali",
+            "Data memiliki kipas"
+          ],
+          "answer": 0,
+          "why": "RAM tidak mempertahankan isinya ketika komputer kehilangan daya."
+        },
+        {
+          "q": "Di mana modul RAM dipasang?",
+          "options": [
+            "Slot memori",
+            "Soket CPU",
+            "Konektor SATA saja",
+            "Port audio"
+          ],
+          "answer": 0,
+          "why": "Modul RAM dipasang ke slot memori yang sesuai pada motherboard."
+        },
+        {
+          "q": "Bentuk modul apa yang umum untuk desktop?",
+          "options": [
+            "DIMM",
+            "Nano-SIM",
+            "HDMI",
+            "RJ-45"
+          ],
+          "answer": 0,
+          "why": "DIMM adalah bentuk modul memori yang umum pada desktop."
+        },
+        {
+          "q": "Apa yang perlu diperiksa sebelum memasang RAM?",
+          "options": [
+            "Dukungan jenis dan generasi motherboard",
+            "Warna casing saja",
+            "Model router",
+            "Ukuran layar"
+          ],
+          "answer": 0,
+          "why": "Jenis RAM, generasi, dan batas platform harus sesuai dukungan motherboard."
+        }
+      ]
+    },
+    "board": {
+      "id": "board",
+      "n": "03",
+      "name": "Motherboard",
+      "full": "Papan utama komputer",
+      "sub": "Papan penghubung komponen",
+      "intro": "Motherboard menghubungkan komponen lewat soket, slot, jalur, dan konektor. Soket CPU, chipset, memori, serta dimensi ikut menentukan dukungannya.",
+      "body": "Papan sirkuit utama menyediakan jalur komunikasi dan koneksi daya untuk prosesor, memori, penyimpanan, dan perangkat lain. Susunan berbeda antar-model.",
+      "points": [
+        "CPU harus sesuai soket dan dukungan firmware/platform.",
+        "Slot dan konektor berbeda antar-model motherboard.",
+        "Foto yang ditampilkan beridentitas model; bukan diagram rakitan yang kompatibel."
+      ],
+      "terms": [
+        [
+          "Soket CPU",
+          "Antarmuka yang menentukan keluarga prosesor yang didukung."
+        ],
+        [
+          "DIMM",
+          "Slot untuk modul memori desktop."
+        ],
+        [
+          "SATA",
+          "Antarmuka dan konektor untuk perangkat penyimpanan SATA."
+        ]
+      ],
+      "gallery": [
+        "board"
+      ],
+      "qs": [
+        {
+          "q": "Apa fungsi utama motherboard?",
+          "options": [
+            "Menghubungkan komponen dan menyediakan jalur komunikasi",
+            "Menyimpan semua berkas permanen",
+            "Menggantikan monitor",
+            "Mencetak dokumen"
+          ],
+          "answer": 0,
+          "why": "Motherboard menjadi papan utama tempat komponen terhubung dan berkomunikasi."
+        },
+        {
+          "q": "Bagian mana terkait pemasangan CPU?",
+          "options": [
+            "Soket CPU",
+            "Slot kartu SIM",
+            "Port audio saja",
+            "Baterai mouse"
+          ],
+          "answer": 0,
+          "why": "CPU dipasang pada soket motherboard yang kompatibel."
+        },
+        {
+          "q": "Apa yang perlu diperiksa untuk kecocokan CPU dan papan?",
+          "options": [
+            "Soket dan dukungan platform/firmware",
+            "Warna merek",
+            "Ukuran keyboard",
+            "Jenis kertas printer"
+          ],
+          "answer": 0,
+          "why": "Soket dan dukungan platform/firmware menentukan kompatibilitas."
+        },
+        {
+          "q": "Modul memori desktop umum dipasang ke slot mana?",
+          "options": [
+            "DIMM",
+            "Soket prosesor",
+            "Port jaringan",
+            "Header kipas saja"
+          ],
+          "answer": 0,
+          "why": "Modul memori desktop umum masuk ke slot DIMM."
+        },
+        {
+          "q": "Foto ASRock A320M-DVS R4.0 menggunakan platform apa?",
+          "options": [
+            "AMD AM4",
+            "Intel LGA1700",
+            "Apple M-series",
+            "Tanpa soket"
+          ],
+          "answer": 0,
+          "why": "Model pada foto adalah motherboard AMD AM4; foto CPU Intel di materi lain bukan pasangannya."
+        }
+      ]
+    },
+    "storage": {
+      "id": "storage",
+      "n": "04",
+      "name": "Penyimpanan",
+      "full": "Data jangka panjang",
+      "sub": "Media simpan nonvolatil",
+      "intro": "Perangkat penyimpanan mempertahankan sistem, aplikasi, dan berkas meskipun daya terputus. Jenis umum: SSD SATA, SSD NVMe, dan HDD.",
+      "body": "SSD memakai memori flash tanpa bagian mekanik bergerak; HDD menyimpan data pada piringan magnetik berputar. Periksa bentuk dan antarmuka seperti SATA atau M.2/NVMe.",
+      "points": [
+        "Foto Samsung 870 QVO adalah SSD SATA 2,5 inci model 8TB.",
+        "PCB internal berasal dari Patriot P210 1TB, model yang berbeda.",
+        "Bentuk dan antarmuka harus didukung perangkat."
+      ],
+      "terms": [
+        [
+          "SATA",
+          "Antarmuka untuk banyak SSD 2,5 inci dan HDD."
+        ],
+        [
+          "NVMe",
+          "Protokol penyimpanan berbasis PCIe, sering pada SSD M.2."
+        ],
+        [
+          "NAND",
+          "Teknologi memori flash dalam banyak SSD."
+        ]
+      ],
+      "gallery": [
+        "ssd1",
+        "ssd2"
+      ],
+      "qs": [
+        {
+          "q": "Apa fungsi perangkat storage?",
+          "options": [
+            "Menyimpan sistem, aplikasi, dan berkas setelah daya mati",
+            "Menjalankan semua instruksi CPU",
+            "Menyegarkan piksel layar",
+            "Mengatur kipas saja"
+          ],
+          "answer": 0,
+          "why": "Penyimpanan menahan data secara nonvolatil."
+        },
+        {
+          "q": "Apa perbedaan umum SSD dan HDD?",
+          "options": [
+            "SSD memakai flash; HDD memakai piringan magnetik",
+            "SSD selalu punya piringan berputar",
+            "HDD tidak menyimpan data",
+            "Keduanya adalah RAM"
+          ],
+          "answer": 0,
+          "why": "SSD memakai memori flash; HDD memakai piringan magnetik berputar."
+        },
+        {
+          "q": "Antarmuka pada Samsung 870 QVO di foto adalah?",
+          "options": [
+            "SATA 2,5 inci",
+            "NVMe M.2",
+            "DIMM",
+            "USB-C"
+          ],
+          "answer": 0,
+          "why": "Model di foto adalah Samsung 870 QVO SATA 2,5 inci."
+        },
+        {
+          "q": "Apa yang perlu diperiksa saat memilih SSD?",
+          "options": [
+            "Bentuk dan antarmuka yang didukung",
+            "Warna ikon sistem",
+            "Model speaker",
+            "Tombol keyboard"
+          ],
+          "answer": 0,
+          "why": "Bentuk dan antarmuka harus cocok dengan dukungan perangkat."
+        },
+        {
+          "q": "Foto Patriot P210 dan Samsung 870 QVO menunjukkan apa?",
+          "options": [
+            "Dua model SSD yang berbeda",
+            "Satu perangkat dengan ukuran sama",
+            "Satu motherboard",
+            "Modul RAM"
+          ],
+          "answer": 0,
+          "why": "Foto menunjukkan dua model SSD yang berbeda, bukan satu perangkat."
+        }
+      ]
+    }
+  },
+  "en": {
+    "cpu": {
+      "name": "CPU",
+      "full": "Central Processing Unit",
+      "sub": "Central processing unit",
+      "intro": "The CPU executes instructions and coordinates core system operations. Workload, design, power, and cooling also affect real-world performance.",
+      "body": "The control unit directs instruction sequences; the arithmetic logic unit performs specific operations. Cache keeps frequently needed data closer to the cores.",
+      "points": [
+        "Match the socket and platform support of the motherboard.",
+        "Cooling keeps operating temperatures within the intended range.",
+        "Core and thread counts describe capacity, not performance on their own."
+      ],
+      "terms": [
+        [
+          "Core",
+          "A processing unit that executes instruction streams."
+        ],
+        [
+          "Cache",
+          "Small, fast memory close to processor cores."
+        ],
+        [
+          "Socket",
+          "The physical and electrical interface to the motherboard."
+        ]
+      ],
+      "qs": [
+        [
+          "Which component executes program instructions?",
+          [
+            "CPU",
+            "RAM",
+            "SSD",
+            "SATA connector"
+          ],
+          0,
+          "The CPU executes instructions and coordinates processing operations."
+        ],
+        [
+          "What does CPU cache do?",
+          [
+            "Keeps frequently needed data close to the cores",
+            "Connects the computer to a network",
+            "Stores files after power is lost",
+            "Changes household voltage"
+          ],
+          0,
+          "Cache is fast memory close to the cores for frequently needed data and instructions."
+        ],
+        [
+          "What does a processor socket mean?",
+          [
+            "The CPU mounting interface on the motherboard",
+            "An SSD storage bay",
+            "A protective layer on RAM",
+            "An extra fan"
+          ],
+          0,
+          "The socket connects the processor and motherboard physically and electrically."
+        ],
+        [
+          "Why is CPU cooling important?",
+          [
+            "It helps keep operating temperatures in range",
+            "It increases RAM capacity",
+            "It changes the display connector",
+            "It stores temporary files"
+          ],
+          0,
+          "Heat removal helps the CPU operate within its designed temperature range."
+        ],
+        [
+          "Does core count alone always determine overall performance?",
+          [
+            "No; workload and design matter too",
+            "Yes, always",
+            "Only for storage",
+            "Only when the computer is off"
+          ],
+          0,
+          "Performance also depends on workload, architecture, frequency, power, and cooling."
+        ]
+      ]
+    },
+    "ram": {
+      "name": "RAM",
+      "full": "Random Access Memory",
+      "sub": "Temporary working memory",
+      "intro": "RAM holds data currently in use so the CPU can access it quickly. RAM is volatile: working data in it is lost when power is removed.",
+      "body": "RAM is installed in motherboard memory slots. A common desktop module is a DIMM; smaller devices may use different form factors. The generation and configuration must match platform support.",
+      "points": [
+        "Adequate capacity helps several active workloads run together.",
+        "RAM is not permanent file storage.",
+        "The module type and generation must match motherboard support."
+      ],
+      "terms": [
+        [
+          "Volatile",
+          "Data is lost when power is removed."
+        ],
+        [
+          "DIMM",
+          "A common desktop memory-module form factor."
+        ],
+        [
+          "Channel",
+          "An active memory communication path that depends on the configuration."
+        ]
+      ],
+      "qs": [
+        [
+          "What is RAM’s primary role while a computer is running?",
+          [
+            "Holds data currently in use",
+            "Stores permanent archives",
+            "Connects the power cable",
+            "Runs the cooler"
+          ],
+          0,
+          "RAM holds active data for fast working access by the CPU."
+        ],
+        [
+          "What does volatile memory mean?",
+          [
+            "Data is lost when power is removed",
+            "Data is always stored forever",
+            "Data can only be read once",
+            "Data has a fan"
+          ],
+          0,
+          "RAM does not retain its contents when the computer loses power."
+        ],
+        [
+          "Where is a RAM module installed?",
+          [
+            "A memory slot",
+            "A CPU socket",
+            "A SATA connector only",
+            "An audio port"
+          ],
+          0,
+          "A RAM module is installed in a compatible motherboard memory slot."
+        ],
+        [
+          "Which module form factor is common for desktops?",
+          [
+            "DIMM",
+            "Nano-SIM",
+            "HDMI",
+            "RJ-45"
+          ],
+          0,
+          "DIMM is a common desktop memory-module form factor."
+        ],
+        [
+          "What should be checked before installing RAM?",
+          [
+            "Motherboard memory type and generation support",
+            "Case color only",
+            "Router model",
+            "Screen size"
+          ],
+          0,
+          "RAM type, generation, and platform limits must match motherboard support."
+        ]
+      ]
+    },
+    "board": {
+      "name": "Motherboard",
+      "full": "The computer’s main board",
+      "sub": "Component interconnection board",
+      "intro": "A motherboard connects components through sockets, slots, traces, and connectors. The CPU socket, chipset, memory, and board dimensions all affect platform support.",
+      "body": "The main circuit board provides communication paths and power connections for the processor, memory, storage, and other devices. Layouts vary by model.",
+      "points": [
+        "The CPU must match the socket and platform/firmware support.",
+        "Slots and connectors vary by motherboard model.",
+        "Photos are identified by model; they do not represent one compatible build."
+      ],
+      "terms": [
+        [
+          "CPU socket",
+          "An interface that determines which processor families are supported."
+        ],
+        [
+          "DIMM",
+          "A slot for desktop memory modules."
+        ],
+        [
+          "SATA",
+          "An interface and connector for SATA storage devices."
+        ]
+      ],
+      "qs": [
+        [
+          "What is the motherboard’s primary function?",
+          [
+            "Connects components and provides communication paths",
+            "Stores every permanent file",
+            "Replaces the monitor",
+            "Prints documents"
+          ],
+          0,
+          "The motherboard is the main board where components connect and communicate."
+        ],
+        [
+          "Which part is associated with installing a CPU?",
+          [
+            "CPU socket",
+            "SIM card slot",
+            "Audio port only",
+            "Mouse battery"
+          ],
+          0,
+          "A CPU is installed in a compatible motherboard socket."
+        ],
+        [
+          "What should be checked for CPU and board compatibility?",
+          [
+            "Socket and platform/firmware support",
+            "Brand color",
+            "Keyboard size",
+            "Printer paper type"
+          ],
+          0,
+          "Socket and platform/firmware support determine compatibility."
+        ],
+        [
+          "Which slot commonly holds desktop memory modules?",
+          [
+            "DIMM",
+            "Processor socket",
+            "Network port",
+            "Fan header only"
+          ],
+          0,
+          "Common desktop memory modules fit DIMM slots."
+        ],
+        [
+          "Which platform does the ASRock A320M-DVS R4.0 photo use?",
+          [
+            "AMD AM4",
+            "Intel LGA1700",
+            "Apple M-series",
+            "No socket"
+          ],
+          0,
+          "The pictured motherboard uses AMD AM4; the Intel CPU photo elsewhere is not a compatible match."
+        ]
+      ]
+    },
+    "storage": {
+      "name": "Storage",
+      "full": "Long-term data",
+      "sub": "Non-volatile storage media",
+      "intro": "Storage devices retain the operating system, applications, and files when power is removed. Common types include SATA SSDs, NVMe SSDs, and HDDs.",
+      "body": "SSDs use flash memory with no moving mechanical parts; HDDs store data on rotating magnetic platters. Check form factor and interface, such as SATA or M.2/NVMe.",
+      "points": [
+        "The pictured Samsung 870 QVO is an 8 TB 2.5-inch SATA SSD.",
+        "The internal PCB is from a different model: Patriot P210 1 TB.",
+        "The device must support the selected form factor and interface."
+      ],
+      "terms": [
+        [
+          "SATA",
+          "An interface used by many 2.5-inch SSDs and HDDs."
+        ],
+        [
+          "NVMe",
+          "A PCIe-based storage protocol, often used with M.2 SSDs."
+        ],
+        [
+          "NAND",
+          "Flash-memory technology used in many SSDs."
+        ]
+      ],
+      "qs": [
+        [
+          "What does a storage device do?",
+          [
+            "Retains the operating system, applications, and files after power is off",
+            "Executes all CPU instructions",
+            "Refreshes screen pixels",
+            "Only controls fans"
+          ],
+          0,
+          "Storage retains data non-volatily."
+        ],
+        [
+          "What is a common difference between SSDs and HDDs?",
+          [
+            "SSDs use flash; HDDs use magnetic platters",
+            "SSDs always have rotating platters",
+            "HDDs cannot store data",
+            "Both are RAM"
+          ],
+          0,
+          "SSDs use flash memory; HDDs use rotating magnetic platters."
+        ],
+        [
+          "Which interface does the pictured Samsung 870 QVO use?",
+          [
+            "2.5-inch SATA",
+            "M.2 NVMe",
+            "DIMM",
+            "USB-C"
+          ],
+          0,
+          "The pictured model is a Samsung 870 QVO 2.5-inch SATA SSD."
+        ],
+        [
+          "What should be checked when choosing an SSD?",
+          [
+            "A supported form factor and interface",
+            "Operating-system icon color",
+            "Speaker model",
+            "Keyboard key"
+          ],
+          0,
+          "The form factor and interface must be supported by the device."
+        ],
+        [
+          "What do the Patriot P210 and Samsung 870 QVO photos show?",
+          [
+            "Two different SSD models",
+            "One device in two equal sizes",
+            "One motherboard",
+            "A RAM module"
+          ],
+          0,
+          "The photos show two different SSD models, not one device."
+        ]
+      ]
+    }
+  }
+}

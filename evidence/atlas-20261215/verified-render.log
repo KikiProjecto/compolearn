@@ -1,0 +1,14 @@
+{'name': 'figcraft', 'title': 'FigCraft', 'version': '0.12.1'}
+{'document': {'colorProfile': 'srgb', 'currentPage': 1, 'dirty': False, 'history': {'redo': 0, 'undo': []}, 'id': 2, 'images': 12, 'kind': 'design', 'name': 'CompoLearn-final', 'pages': [{'background': '#3D4149', 'children': [{'absoluteBounds': {'height': 960.0, 'width': 1440.0, 'x': 0.0, 'y': 0.0}, 'boundVariables': {
+[{'children': 196, 'current': True, 'divider': False, 'id': 1, 'name': '01   Learning studio     /     ID + EN'}, {'children': 11, 'current': False, 'divider': False, 'id': 4952, 'name': '02   Logo, hardware & components'}]
+render 0 2.2
+render 30 7.1
+render 60 8.0
+render 90 8.5
+render 120 9.5
+render 150 10.5
+render 180 11.0
+[(1854, '01    Core   /   Identity'), (4822, '02    Hardware   /   Exploded view & parts'), (1914, '03    Actions   /   Controls and feedback'), (3913, '04    Navigation   /   Selections'), (4887, '05   Atlas   /   ID'), (3973, '06   Atlas   /   EN'), (1991, '07    Photography   /   Models & credits'), (4050, '08    Reading   /   Anatomy & type'), (7317, '09    Interaction   /   Primary button'), (7334, '10    Anatomy   /   Numbered diagrams'), (7645, '11    Anatomy   /   Phone')]
+{'text': 'answer == "B"', 'type': 'boolean', 'value': {'type': 'boolean', 'value': True}}
+{'text': 'Score + 1', 'type': 'number', 'value': {'type': 'number', 'value': 5.0}}
+seconds 34.14515948295593

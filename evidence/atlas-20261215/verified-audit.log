@@ -1,0 +1,2 @@
+overlap 0 []
+Counter({'vector': 14553, 'frame': 6405, 'text': 4875, 'instance': 3289, 'rectangle': 305, 'component': 140, 'page': 2, 'componentSet': 1}) Counter({'variableBindings': 12348, 'targetSize': 2219, 'routes': 1896, 'answers': 320, 'languageSwitches': 196, 'reachable': 196, 'quizSteps': 80, 'reports': 16})

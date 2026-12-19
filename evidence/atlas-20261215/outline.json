@@ -1,0 +1,1551 @@
+{
+ "colorProfile": "srgb",
+ "currentPage": 1,
+ "dirty": false,
+ "history": {
+  "redo": 0,
+  "undo": []
+ },
+ "id": 2,
+ "images": 12,
+ "kind": "design",
+ "name": "CompoLearn-final",
+ "pages": [
+  {
+   "children": [
+    {
+     "childCount": 3,
+     "id": 2,
+     "name": "ID  /  Desktop  /  01   Home",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 167,
+     "name": "ID  /  Desktop  /  02   CPU",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 274,
+     "name": "ID  /  Desktop  /  03   RAM",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 343,
+     "name": "ID  /  Desktop  /  04   Board",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 412,
+     "name": "ID  /  Desktop  /  05   Storage",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 485,
+     "name": "ID  /  Desktop  /  06   Quiz CPU 1",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 572,
+     "name": "ID  /  Desktop  /  07   Result CPU",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 644,
+     "name": "ID  /  Desktop  /  08   History",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 708,
+     "name": "ID  /  Desktop  /  09   Editor",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 802,
+     "name": "ID  /  Desktop  /  10   Review",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 888,
+     "name": "ID  /  Desktop  /  11   Approved",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 950,
+     "name": "ID  /  Desktop  /  12   Revision",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 1015,
+     "name": "ID  /  Desktop  /  13   Gate",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 1072,
+     "name": "ID  /  Desktop  /  14   Saved",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 1133,
+     "name": "ID  /  Phone  /  01   Home",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 1201,
+     "name": "ID  /  Phone  /  02   CPU",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 1251,
+     "name": "ID  /  Phone  /  03   RAM",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 1297,
+     "name": "ID  /  Phone  /  04   Board",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 1343,
+     "name": "ID  /  Phone  /  05   Storage",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 1393,
+     "name": "ID  /  Phone  /  06   Quiz CPU 1",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 1453,
+     "name": "ID  /  Phone  /  07   Result CPU",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 1508,
+     "name": "ID  /  Phone  /  09   Editor",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 1561,
+     "name": "ID  /  Phone  /  10   Review",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 1613,
+     "name": "ID  /  Phone  /  14   Saved",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 1662,
+     "name": "ID  /  Phone  /  08   History",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 1708,
+     "name": "ID  /  Phone  /  13   Gate",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 1758,
+     "name": "ID  /  Phone  /  12   Revision",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 1806,
+     "name": "ID  /  Phone  /  11   Approved",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 2061,
+     "name": "EN  /  Desktop  /  01   Home",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 2226,
+     "name": "EN  /  Desktop  /  02   CPU",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 2333,
+     "name": "EN  /  Desktop  /  03   RAM",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 2402,
+     "name": "EN  /  Desktop  /  04   Board",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 2471,
+     "name": "EN  /  Desktop  /  05   Storage",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 2544,
+     "name": "EN  /  Desktop  /  06   Quiz CPU 1",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 2631,
+     "name": "EN  /  Desktop  /  07   Result CPU",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 2703,
+     "name": "EN  /  Desktop  /  08   History",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 2767,
+     "name": "EN  /  Desktop  /  09   Editor",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 2861,
+     "name": "EN  /  Desktop  /  10   Review",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 2947,
+     "name": "EN  /  Desktop  /  11   Approved",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 3009,
+     "name": "EN  /  Desktop  /  12   Revision",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 3074,
+     "name": "EN  /  Desktop  /  13   Gate",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 3131,
+     "name": "EN  /  Desktop  /  14   Saved",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 3192,
+     "name": "EN  /  Phone  /  01   Home",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 3260,
+     "name": "EN  /  Phone  /  02   CPU",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 3310,
+     "name": "EN  /  Phone  /  03   RAM",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 3356,
+     "name": "EN  /  Phone  /  04   Board",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 3402,
+     "name": "EN  /  Phone  /  05   Storage",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 3452,
+     "name": "EN  /  Phone  /  06   Quiz CPU 1",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 3512,
+     "name": "EN  /  Phone  /  07   Result CPU",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 3567,
+     "name": "EN  /  Phone  /  09   Editor",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 3620,
+     "name": "EN  /  Phone  /  10   Review",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 3672,
+     "name": "EN  /  Phone  /  14   Saved",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 3721,
+     "name": "EN  /  Phone  /  08   History",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 3767,
+     "name": "EN  /  Phone  /  13   Gate",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 3817,
+     "name": "EN  /  Phone  /  12   Revision",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 3865,
+     "name": "EN  /  Phone  /  11   Approved",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7948,
+     "name": "ID  /  Desktop  /  15   Catalog",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7949,
+     "name": "ID  /  Desktop  /  16   Photo CPU",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7950,
+     "name": "ID  /  Desktop  /  17   Photo storage",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7951,
+     "name": "ID  /  Desktop  /  18   Profile",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7952,
+     "name": "ID  /  Desktop  /  19   Sessions",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7953,
+     "name": "ID  /  Desktop  /  20   Edit questions",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7954,
+     "name": "ID  /  Desktop  /  21   Edit media",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7955,
+     "name": "ID  /  Desktop  /  22   Quiz CPU 2",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7956,
+     "name": "ID  /  Desktop  /  23   Quiz CPU 3",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7957,
+     "name": "ID  /  Desktop  /  24   Quiz CPU 4",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7958,
+     "name": "ID  /  Desktop  /  25   Quiz CPU 5",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7959,
+     "name": "ID  /  Desktop  /  26   Quiz RAM 1",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7960,
+     "name": "ID  /  Desktop  /  27   Quiz RAM 2",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7961,
+     "name": "ID  /  Desktop  /  28   Quiz RAM 3",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7962,
+     "name": "ID  /  Desktop  /  29   Quiz RAM 4",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7963,
+     "name": "ID  /  Desktop  /  30   Quiz RAM 5",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7964,
+     "name": "ID  /  Desktop  /  31   Result RAM",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7965,
+     "name": "ID  /  Desktop  /  32   Quiz board 1",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7966,
+     "name": "ID  /  Desktop  /  33   Quiz board 2",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7967,
+     "name": "ID  /  Desktop  /  34   Quiz board 3",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7968,
+     "name": "ID  /  Desktop  /  35   Quiz board 4",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7969,
+     "name": "ID  /  Desktop  /  36   Quiz board 5",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7970,
+     "name": "ID  /  Desktop  /  37   Result board",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7971,
+     "name": "ID  /  Desktop  /  38   Quiz storage 1",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7972,
+     "name": "ID  /  Desktop  /  39   Quiz storage 2",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7973,
+     "name": "ID  /  Desktop  /  40   Quiz storage 3",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7974,
+     "name": "ID  /  Desktop  /  41   Quiz storage 4",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7975,
+     "name": "ID  /  Desktop  /  42   Quiz storage 5",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7976,
+     "name": "ID  /  Desktop  /  43   Result storage",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7977,
+     "name": "ID  /  Desktop  /  44   Anatomy CPU",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7978,
+     "name": "ID  /  Desktop  /  45   Anatomy RAM",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7979,
+     "name": "ID  /  Desktop  /  46   Anatomy board",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7980,
+     "name": "ID  /  Desktop  /  47   Anatomy storage",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7981,
+     "name": "ID  /  Phone  /  15   Catalog",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7982,
+     "name": "ID  /  Phone  /  16   Photo CPU",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7983,
+     "name": "ID  /  Phone  /  17   Photo storage",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7984,
+     "name": "ID  /  Phone  /  18   Profile",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7985,
+     "name": "ID  /  Phone  /  19   Sessions",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7986,
+     "name": "ID  /  Phone  /  20   Edit questions",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7987,
+     "name": "ID  /  Phone  /  21   Edit media",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7988,
+     "name": "ID  /  Phone  /  22   Quiz CPU 2",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7989,
+     "name": "ID  /  Phone  /  23   Quiz CPU 3",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7990,
+     "name": "ID  /  Phone  /  24   Quiz CPU 4",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7991,
+     "name": "ID  /  Phone  /  25   Quiz CPU 5",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7992,
+     "name": "ID  /  Phone  /  26   Quiz RAM 1",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7993,
+     "name": "ID  /  Phone  /  27   Quiz RAM 2",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7994,
+     "name": "ID  /  Phone  /  28   Quiz RAM 3",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7995,
+     "name": "ID  /  Phone  /  29   Quiz RAM 4",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7996,
+     "name": "ID  /  Phone  /  30   Quiz RAM 5",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7997,
+     "name": "ID  /  Phone  /  31   Result RAM",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7998,
+     "name": "ID  /  Phone  /  32   Quiz board 1",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7999,
+     "name": "ID  /  Phone  /  33   Quiz board 2",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8000,
+     "name": "ID  /  Phone  /  34   Quiz board 3",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8001,
+     "name": "ID  /  Phone  /  35   Quiz board 4",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8002,
+     "name": "ID  /  Phone  /  36   Quiz board 5",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8003,
+     "name": "ID  /  Phone  /  37   Result board",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8004,
+     "name": "ID  /  Phone  /  38   Quiz storage 1",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8005,
+     "name": "ID  /  Phone  /  39   Quiz storage 2",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8006,
+     "name": "ID  /  Phone  /  40   Quiz storage 3",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8007,
+     "name": "ID  /  Phone  /  41   Quiz storage 4",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8008,
+     "name": "ID  /  Phone  /  42   Quiz storage 5",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8009,
+     "name": "ID  /  Phone  /  43   Result storage",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8010,
+     "name": "ID  /  Phone  /  44   Anatomy CPU",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8011,
+     "name": "ID  /  Phone  /  45   Anatomy RAM",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8012,
+     "name": "ID  /  Phone  /  46   Anatomy board",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8013,
+     "name": "ID  /  Phone  /  47   Anatomy storage",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8014,
+     "name": "ID  /  Phone  /  48   Read CPU",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8015,
+     "name": "ID  /  Phone  /  49   Read RAM",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8016,
+     "name": "ID  /  Phone  /  50   Read board",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8017,
+     "name": "ID  /  Phone  /  51   Read storage",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8018,
+     "name": "EN  /  Desktop  /  15   Catalog",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8019,
+     "name": "EN  /  Desktop  /  16   Photo CPU",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8020,
+     "name": "EN  /  Desktop  /  17   Photo storage",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8021,
+     "name": "EN  /  Desktop  /  18   Profile",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8022,
+     "name": "EN  /  Desktop  /  19   Sessions",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8023,
+     "name": "EN  /  Desktop  /  20   Edit questions",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8024,
+     "name": "EN  /  Desktop  /  21   Edit media",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8025,
+     "name": "EN  /  Desktop  /  22   Quiz CPU 2",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8026,
+     "name": "EN  /  Desktop  /  23   Quiz CPU 3",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8027,
+     "name": "EN  /  Desktop  /  24   Quiz CPU 4",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8028,
+     "name": "EN  /  Desktop  /  25   Quiz CPU 5",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8029,
+     "name": "EN  /  Desktop  /  26   Quiz RAM 1",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8030,
+     "name": "EN  /  Desktop  /  27   Quiz RAM 2",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8031,
+     "name": "EN  /  Desktop  /  28   Quiz RAM 3",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8032,
+     "name": "EN  /  Desktop  /  29   Quiz RAM 4",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8033,
+     "name": "EN  /  Desktop  /  30   Quiz RAM 5",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8034,
+     "name": "EN  /  Desktop  /  31   Result RAM",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8035,
+     "name": "EN  /  Desktop  /  32   Quiz board 1",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8036,
+     "name": "EN  /  Desktop  /  33   Quiz board 2",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8037,
+     "name": "EN  /  Desktop  /  34   Quiz board 3",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8038,
+     "name": "EN  /  Desktop  /  35   Quiz board 4",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8039,
+     "name": "EN  /  Desktop  /  36   Quiz board 5",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8040,
+     "name": "EN  /  Desktop  /  37   Result board",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8041,
+     "name": "EN  /  Desktop  /  38   Quiz storage 1",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8042,
+     "name": "EN  /  Desktop  /  39   Quiz storage 2",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8043,
+     "name": "EN  /  Desktop  /  40   Quiz storage 3",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8044,
+     "name": "EN  /  Desktop  /  41   Quiz storage 4",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8045,
+     "name": "EN  /  Desktop  /  42   Quiz storage 5",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8046,
+     "name": "EN  /  Desktop  /  43   Result storage",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8047,
+     "name": "EN  /  Desktop  /  44   Anatomy CPU",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8048,
+     "name": "EN  /  Desktop  /  45   Anatomy RAM",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8049,
+     "name": "EN  /  Desktop  /  46   Anatomy board",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8050,
+     "name": "EN  /  Desktop  /  47   Anatomy storage",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8051,
+     "name": "EN  /  Phone  /  15   Catalog",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8052,
+     "name": "EN  /  Phone  /  16   Photo CPU",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8053,
+     "name": "EN  /  Phone  /  17   Photo storage",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8054,
+     "name": "EN  /  Phone  /  18   Profile",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8055,
+     "name": "EN  /  Phone  /  19   Sessions",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8056,
+     "name": "EN  /  Phone  /  20   Edit questions",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8057,
+     "name": "EN  /  Phone  /  21   Edit media",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8058,
+     "name": "EN  /  Phone  /  22   Quiz CPU 2",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8059,
+     "name": "EN  /  Phone  /  23   Quiz CPU 3",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8060,
+     "name": "EN  /  Phone  /  24   Quiz CPU 4",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8061,
+     "name": "EN  /  Phone  /  25   Quiz CPU 5",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8062,
+     "name": "EN  /  Phone  /  26   Quiz RAM 1",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8063,
+     "name": "EN  /  Phone  /  27   Quiz RAM 2",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8064,
+     "name": "EN  /  Phone  /  28   Quiz RAM 3",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8065,
+     "name": "EN  /  Phone  /  29   Quiz RAM 4",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8066,
+     "name": "EN  /  Phone  /  30   Quiz RAM 5",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8067,
+     "name": "EN  /  Phone  /  31   Result RAM",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8068,
+     "name": "EN  /  Phone  /  32   Quiz board 1",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8069,
+     "name": "EN  /  Phone  /  33   Quiz board 2",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8070,
+     "name": "EN  /  Phone  /  34   Quiz board 3",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8071,
+     "name": "EN  /  Phone  /  35   Quiz board 4",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8072,
+     "name": "EN  /  Phone  /  36   Quiz board 5",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8073,
+     "name": "EN  /  Phone  /  37   Result board",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8074,
+     "name": "EN  /  Phone  /  38   Quiz storage 1",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8075,
+     "name": "EN  /  Phone  /  39   Quiz storage 2",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8076,
+     "name": "EN  /  Phone  /  40   Quiz storage 3",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8077,
+     "name": "EN  /  Phone  /  41   Quiz storage 4",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8078,
+     "name": "EN  /  Phone  /  42   Quiz storage 5",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8079,
+     "name": "EN  /  Phone  /  43   Result storage",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8080,
+     "name": "EN  /  Phone  /  44   Anatomy CPU",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8081,
+     "name": "EN  /  Phone  /  45   Anatomy RAM",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8082,
+     "name": "EN  /  Phone  /  46   Anatomy board",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8083,
+     "name": "EN  /  Phone  /  47   Anatomy storage",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8084,
+     "name": "EN  /  Phone  /  48   Read CPU",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8085,
+     "name": "EN  /  Phone  /  49   Read RAM",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8086,
+     "name": "EN  /  Phone  /  50   Read board",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 8087,
+     "name": "EN  /  Phone  /  51   Read storage",
+     "type": "FRAME",
+     "visible": true
+    }
+   ],
+   "id": 1,
+   "name": "01   Learning studio     /     ID + EN",
+   "type": "PAGE",
+   "visible": true
+  },
+  {
+   "children": [
+    {
+     "childCount": 3,
+     "id": 1854,
+     "name": "01    Core   /   Identity",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 10,
+     "id": 1914,
+     "name": "03    Actions   /   Controls and feedback",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 4,
+     "id": 1991,
+     "name": "07    Photography   /   Models & credits",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 10,
+     "id": 3913,
+     "name": "04    Navigation   /   Selections",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 6,
+     "id": 3973,
+     "name": "06   Atlas   /   EN",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 4,
+     "id": 4050,
+     "name": "08    Reading   /   Anatomy & type",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 4,
+     "id": 4822,
+     "name": "02    Hardware   /   Exploded view & parts",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 6,
+     "id": 4887,
+     "name": "05   Atlas   /   ID",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 4,
+     "id": 7317,
+     "name": "09    Interaction   /   Primary button",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7334,
+     "name": "10    Anatomy   /   Numbered diagrams",
+     "type": "FRAME",
+     "visible": true
+    },
+    {
+     "childCount": 3,
+     "id": 7645,
+     "name": "11    Anatomy   /   Phone",
+     "type": "FRAME",
+     "visible": true
+    }
+   ],
+   "id": 4952,
+   "name": "02   Logo, hardware & components",
+   "type": "PAGE",
+   "visible": true
+  }
+ ],
+ "path": "/home/kiki/Prototypes/CL15-verified.figcraft",
+ "selection": [],
+ "styles": [
+  {
+   "id": "S:1",
+   "name": "Feature",
+   "type": "text"
+  },
+  {
+   "id": "S:2",
+   "name": "Title",
+   "type": "text"
+  },
+  {
+   "id": "S:3",
+   "name": "Small",
+   "type": "text"
+  },
+  {
+   "id": "S:4",
+   "name": "Wordmark",
+   "type": "text"
+  },
+  {
+   "id": "S:5",
+   "name": "Subtitle",
+   "type": "text"
+  },
+  {
+   "id": "S:6",
+   "name": "Action",
+   "type": "text"
+  },
+  {
+   "id": "S:7",
+   "name": "Meta",
+   "type": "text"
+  },
+  {
+   "id": "S:8",
+   "name": "Display",
+   "type": "text"
+  },
+  {
+   "id": "S:9",
+   "name": "Label",
+   "type": "text"
+  },
+  {
+   "id": "S:10",
+   "name": "Body",
+   "type": "text"
+  },
+  {
+   "id": "S:11",
+   "name": "Headline",
+   "type": "text"
+  },
+  {
+   "id": "S:12",
+   "name": "Lead",
+   "type": "text"
+  },
+  {
+   "id": "S:13",
+   "name": "Digit",
+   "type": "text"
+  }
+ ],
+ "textEdit": null,
+ "variables": 54
+}

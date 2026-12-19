@@ -1,0 +1,8 @@
+const {chromium}=require('playwright');
+const {pathToFileURL}=require('node:url');const path=require('node:path');const fs=require('node:fs');
+const launch=async()=>chromium.launch({executablePath:process.env.CHROME_BIN||undefined,headless:true});
+const source=path.resolve(process.argv[2]||'compolearn-interactive.html');const url=pathToFileURL(source).href;
+const open=async(b,w,h)=>{const ctx=await b.newContext({offline:true,viewport:{width:w,height:h},reducedMotion:'reduce'});const p=await ctx.newPage();p.setDefaultTimeout(4000);p.on('pageerror',e=>{console.error('PAGE ERROR',e.message)});p.on('dialog',d=>d.accept());await p.goto(url);await p.evaluate(()=>document.fonts.ready);return p};
+const shot=async(p,name,opt={})=>{fs.mkdirSync('screens',{recursive:true});await p.screenshot({path:'screens/'+name+'.png',animations:'disabled',...opt})};
+module.exports={launch,open,shot,source,url};
+if(require.main===module)(async()=>{const b=await launch();try{for(const [w,h]of [[1440,960],[390,844],[320,720],[768,1024]]){const p=await open(b,w,h);await shot(p,w+'-home');console.log(w,await p.evaluate(()=>[document.title,document.body.scrollWidth,document.body.scrollHeight,document.querySelector('.atlas-tile')?.getBoundingClientRect().toJSON()]));await p.locator('.atlas-tile').first().click();await shot(p,w+'-cpu');await p.locator('[data-a=parts]:visible').last().click();await shot(p,w+'-pins');await p.locator('[data-a=quiz]').click();await shot(p,w+'-quiz');await p.locator('nav:visible [data-area=manage]').click();await shot(p,w+'-editor');await p.context().close()}}finally{await b.close()}})().catch(e=>{console.error(e);process.exitCode=1});
