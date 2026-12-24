@@ -1,9 +1,7 @@
+*.zip
 .vercel
 build/CompoLearn-final.figcraft
 build/composlearn-interactive.html
-CompoLearn-components-frames.zip
-CompoLearn-artwork.zip
-CompoLearn-build.zip
 .env
 .env.*
 !.env.example
