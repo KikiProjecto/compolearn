@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/screenshots/wordmark.png" alt="CompoLearn" width="420">
+<img src="CompoLearn-logo.png" alt="CompoLearn" width="420">
 
 ### Inside your computer.
 
@@ -112,6 +112,6 @@ Artwork, illustrations, and interface by the CompoLearn project. Photo credits a
 
 <div align="center">
 
-<img src="CompoLearn-logo.png" alt="CompoLearn mark" width="72">
+<img src="docs/screenshots/mark.png" alt="CompoLearn mark" width="72">
 
 </div>
